@@ -17,9 +17,9 @@ You can also serve the repository locally, for example with `python -m http.serv
 
 - Two-player and computer-opponent modes, with three selectable difficulty levels.
 - Animated crosses and circles and a win counter.
-- The current game is stored in browser local storage and can be restored after refreshing the page. Local storage belongs to the browser and the address used to open the game.
+- Game state is stored in browser local storage and can be restored after refreshing the page. A newly started game is not saved immediately. Against the computer, the player's move is saved after the approximately 1.2-second delay and the computer's turn; refreshing during that delay can lose the latest move. Local storage belongs to the browser and the address used to open the game.
 
-The two-player opening moves and Easy games through player and computer wins, score updates and restart were checked in a Chromium-based browser. Restoration after refresh was also checked. Draws and the other difficulty levels have not yet been exhaustively tested.
+The two-player opening moves and Easy games through player and computer wins, score updates and restart were checked in a Chromium-based browser. Restoration after refresh was checked after the computer's turn. Draws and the other difficulty levels have not yet been exhaustively tested.
 
 ## Project structure
 
